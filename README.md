@@ -13,3 +13,7 @@ Start with [reproduction instructions](REPRODUCE.md), the [axiom audit](AUDIT.md
 ## AI assistance and scope
 
 AI tools assisted in preparing the manuscript, formalization, computations, and documentation. The analytic arguments and the computer-assisted parts are distinguished above. This release has not undergone independent peer review or platform certification, does not resolve the general Lehmer problem, and makes no priority claim.
+
+## Shared analytic companion
+
+The manuscript is also included in the [C release](https://github.com/Orc-Lee-Chem/pentanomial-mahler-lean) so that the root-count and extremum development can be reproduced independently. The shared paper is one result, not two.
