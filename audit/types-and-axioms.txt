@@ -1,0 +1,46 @@
+PhaseOrder.unit {n h x : ℝ} (r : PhaseOrder.Ratio n h x) : x ≤ 1
+'PhaseOrder.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.pow_bounds {n h x : ℝ} (r : PhaseOrder.Ratio n h x) : 0 ≤ x ^ 3 ∧ x ^ 3 ≤ 1 ∧ 0 ≤ x ^ 5 ∧ x ^ 5 ≤ 1
+'PhaseOrder.pow_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.linear_upper {n h x : ℝ} (r : PhaseOrder.Ratio n h x) : 2 * n * (1 - x) ≤ h
+'PhaseOrder.linear_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.cubic_upper {n h x : ℝ} (r : PhaseOrder.Ratio n h x) : n * (1 - x ^ 3) ≤ 3 / 2 * h
+'PhaseOrder.cubic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.quintic_upper {n h x : ℝ} (r : PhaseOrder.Ratio n h x) : n * (1 - x ^ 5) ≤ 5 / 2 * h
+'PhaseOrder.quintic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.cubic_lower {n h x : ℝ} (r : PhaseOrder.Ratio n h x) : 3 / 2 * h * (n - 3 / 2 * h) ≤ n ^ 2 * (1 - x ^ 3)
+'PhaseOrder.cubic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.signed_step {n h x : ℝ} (r : PhaseOrder.Ratio n h x) (C D A B bound c d : ℝ) (hc : 0 ≤ c) (hd : 0 ≤ d)
+  (lc : c ≤ C) (ld : -d ≤ D) (lo : C * n ^ 2 + D * n - bound ≤ A) (hi : B ≤ C * n ^ 2 * x ^ 3 + D * n * x ^ 5 + bound)
+  (gap : 2 * bound < c * (3 / 2) * h * (n - 3 / 2 * h) - d * (5 / 2) * h) : B < A
+'PhaseOrder.signed_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.step {n h x : ℝ} (r : PhaseOrder.Ratio n h x) (C D A B bound : ℝ)
+  (coeff : 3e-2 ≤ C ∧ -1e-3 ≤ D ∨ 0.4 ≤ C ∧ -0.57 ≤ D)
+  (regime : h = 3 ∧ 318 ≤ n ∧ bound ≤ 19 ∨ h = 6 ∧ 210 ≤ n ∧ bound ≤ 19 ∨ h = 3 ∧ 100 ≤ n ∧ bound ≤ 6)
+  (lo : C * n ^ 2 + D * n - bound ≤ A) (hi : B ≤ C * n ^ 2 * x ^ 3 + D * n * x ^ 5 + bound) : B < A
+'PhaseOrder.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.window_upper {n h x : ℝ} (r : PhaseOrder.Ratio n h x) (small : h ≤ 5) (C D A u : ℝ) (cap : -u ≤ C)
+  (hu : 0 ≤ u) (hd : D ≤ 0.57) (b : A ≤ C * n ^ 2 * x ^ 3 + D * n * x ^ 5 + 19) :
+  A ≤ C * n ^ 2 + 7.5 * u * n + 0.57 * n + 19
+'PhaseOrder.window_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.window {n h x k y : ℝ} (p : PhaseOrder.Ratio n h x) (r : PhaseOrder.Ratio n k y) (hn : 210 ≤ n) (sh : h ≤ 5)
+  (sk : k ≤ 5) (C D A C' D' B u v : ℝ) (gap : 59e-3 ≤ C' - C) (caps : u + v ≤ 1.372) (hu : 0 ≤ u) (hv : 0 ≤ v)
+  (cu : -u ≤ C) (cv : C' ≤ v) (hd : D ≤ 0.57) (hd' : -0.57 ≤ D') (a : A ≤ C * n ^ 2 * x ^ 3 + D * n * x ^ 5 + 19)
+  (b : C' * n ^ 2 * y ^ 3 + D' * n * y ^ 5 - 19 ≤ B) : A < B
+'PhaseOrder.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.ratio_powers {n h x : ℝ} (r : PhaseOrder.Ratio n h x) (cap : n + h ≤ 1.097 * n) :
+  20 / 23 ≤ x ^ 3 ∧ 0.79 ≤ x ^ 5
+'PhaseOrder.ratio_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.wide_gap (X Y C E : ℝ) (lx : 20 / 23 ≤ X) (ux : X ≤ 1) (ly : 20 / 23 ≤ Y) (uy : Y ≤ 1)
+  (bands : C ≤ -1.3715 ∧ -0.6314 ≤ E ∨ C ≤ -0.6313 ∧ -303e-4 ≤ E ∨ C ≤ -302e-4 ∧ 0.4017 ≤ E ∨ C ≤ 0.4616 ∧ 0.6099 ≤ E) :
+  6e-2 ≤ E * Y - C * X
+'PhaseOrder.wide_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.wide_order (n A B U V : ℝ) (hn : 210 ≤ n) (gap : 6e-2 ≤ V - U) (a : A ≤ U * n ^ 2 + 0.57 * n + 5.5)
+  (b : V * n ^ 2 - 0.57 * n - 5.5 ≤ B) : A < B
+'PhaseOrder.wide_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.critical_order (n A B U V X Y D E : ℝ) (hn : 210 ≤ n) (leading : U ≤ V) (x0 : 0 ≤ X) (x1 : X ≤ 1)
+  (y : 0.79 ≤ Y) (d : D ≤ -10e-3) (e : 49e-3 ≤ E) (a : A ≤ U * n ^ 2 + (D * n + 5.5) * X)
+  (b : V * n ^ 2 + (E * n - 5.5) * Y ≤ B) : A < B
+'PhaseOrder.critical_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhaseOrder.Ratio (n h x : ℝ) : Prop
+'PhaseOrder.Ratio' depends on axioms: [propext, Classical.choice, Quot.sound]

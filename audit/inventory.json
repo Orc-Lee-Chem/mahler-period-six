@@ -1,0 +1,107 @@
+{
+  "order": [
+    "PhaseOrder"
+  ],
+  "modules": {
+    "PhaseOrder": {
+      "kind": "input",
+      "sha256": "b23487077d13f5a1b853a0b01d9d7bbe77d384855a6d5905f117969c70653bf7",
+      "theorems": [
+        "PhaseOrder.unit",
+        "PhaseOrder.pow_bounds",
+        "PhaseOrder.linear_upper",
+        "PhaseOrder.cubic_upper",
+        "PhaseOrder.quintic_upper",
+        "PhaseOrder.cubic_lower",
+        "PhaseOrder.signed_step",
+        "PhaseOrder.step",
+        "PhaseOrder.window_upper",
+        "PhaseOrder.window",
+        "PhaseOrder.ratio_powers",
+        "PhaseOrder.wide_gap",
+        "PhaseOrder.wide_order",
+        "PhaseOrder.critical_order"
+      ],
+      "definitions": [
+        "PhaseOrder.Ratio"
+      ]
+    }
+  },
+  "axioms": {
+    "PhaseOrder.unit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.pow_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.linear_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.cubic_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.quintic_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.cubic_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.signed_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.window_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.window": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.ratio_powers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.wide_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.wide_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.critical_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PhaseOrder.Ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
